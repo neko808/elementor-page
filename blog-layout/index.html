@@ -164,6 +164,17 @@ cssTarget={"Bodhi":"img.style-svg","ForceInlineSVG":"style-svg"};ForceInlineSVGA
 
 p {
 	margin-block-end: 0;
+}
+
+/* Focus outline for all buttons. !important is needed because the theme's
+   reset.css removes the outline when a button is focused with the mouse. */
+button:focus,
+input[type="button"]:focus,
+input[type="submit"]:focus,
+[role="button"]:focus,
+.elementor-button:focus {
+	outline: 2px solid #00133A !important;
+	outline-offset: 2px;
 }		</style>
 		</head>
 <body class="wp-singular page-template page-template-elementor_header_footer page page-id-1609 wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-template-full-width elementor-kit-6 elementor-page elementor-page-1609">

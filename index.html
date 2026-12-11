@@ -1461,11 +1461,13 @@ body .elementor-146 .elementor-element.elementor-element-3117b72 .elementor-labe
 }
 
 .elementor-146 .elementor-element.elementor-element-3117b72 .elementor-button[type="submit"] {
-    color: #ffffff;
+    background-color: #CCFF00;
+    border-color: #CCFF00;
+    color: #000000;
 }
 
 .elementor-146 .elementor-element.elementor-element-3117b72 .elementor-button[type="submit"] svg * {
-    fill: #ffffff;
+    fill: #000000;
 }
 
 .elementor-146 .elementor-element.elementor-element-3117b72 .e-form__buttons__wrapper__button-previous {
@@ -1476,12 +1478,15 @@ body .elementor-146 .elementor-element.elementor-element-3117b72 .elementor-labe
     color: #ffffff;
 }
 
-.elementor-146 .elementor-element.elementor-element-3117b72 .elementor-button[type="submit"]:hover {
-    color: #ffffff;
+.elementor-146 .elementor-element.elementor-element-3117b72 .elementor-button[type="submit"]:hover,
+.elementor-146 .elementor-element.elementor-element-3117b72 .elementor-button[type="submit"]:focus {
+    background-color: #FFFFFF;
+    border-color: #FFFFFF;
+    color: #000000;
 }
 
 .elementor-146 .elementor-element.elementor-element-3117b72 .elementor-button[type="submit"]:hover svg * {
-    fill: #ffffff;
+    fill: #000000;
 }
 
 .elementor-146 .elementor-element.elementor-element-3117b72 .e-form__buttons__wrapper__button-previous:hover {
@@ -2747,6 +2752,53 @@ p {
    .e-con-inner y su valor por defecto es 20px. */
 .elementor-146 .elementor-element.elementor-element-3a4fc36 > .e-con-inner {
 	gap: 0;
+}
+
+.wp-image-77 {
+	border-radius: 28px;
+}
+
+/* Focus outline for all buttons. !important is needed because the theme's
+   reset.css removes the outline when a button is focused with the mouse. */
+button:focus,
+input[type="button"]:focus,
+input[type="submit"]:focus,
+[role="button"]:focus,
+.elementor-button:focus {
+	outline: 2px solid #00133A !important;
+	outline-offset: 2px;
+}
+
+/* Contact section: dark card around the title, text, social icons and form. */
+.contact-card {
+	display: flex;
+	box-sizing: border-box;
+	width: 100%;
+	max-width: 1320px;
+	padding: 43px;
+	background-color: #00133A;
+	border-radius: 36px;
+}
+
+.contact-card .elementor-heading-title,
+.contact-card .elementor-widget-text-editor,
+.contact-card .elementor-widget-text-editor p,
+.contact-card .elementor-field-type-acceptance label {
+	color: #FFFFFF !important;
+}
+
+.contact-card .elementor-button:focus {
+	outline-color: #CCFF00 !important;
+}
+
+.contact-card .elementor-social-icon {
+	background-color: transparent !important;
+}
+
+@media (max-width: 767px) {
+	.contact-card {
+		padding: 24px 0;
+	}
 }		</style>
 		</head>
 <body class="home wp-singular page-template page-template-elementor_header_footer page page-id-146 wp-embed-responsive wp-theme-hello-elementor hello-elementor-default elementor-default elementor-template-full-width elementor-kit-6 elementor-page elementor-page-146">
@@ -3636,6 +3688,7 @@ document.addEventListener("scroll", () => {
 				</div>
 				</div>
 		<div class="elementor-element elementor-element-fbd19a6 e-con-full e-flex e-con e-parent" id="contact" data-id="fbd19a6" data-element_type="container" data-e-type="container">
+		<div class="contact-card">
 		<div class="elementor-element elementor-element-8248fec e-con-full e-flex e-con e-child" data-id="8248fec" data-element_type="container" data-e-type="container">
 				<div class="elementor-element elementor-element-7c62797 elementor-widget elementor-widget-heading" data-id="7c62797" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -3729,6 +3782,7 @@ document.addEventListener("scroll", () => {
 						</div>
 				</div>
 				</div>
+		</div>
 				</div>
 		<div class="elementor-element elementor-element-cdaba5f e-flex e-con-boxed e-con e-parent" data-id="cdaba5f" data-element_type="container" data-e-type="container">
 					<div class="e-con-inner">
